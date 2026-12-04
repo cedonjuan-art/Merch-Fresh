@@ -1,0 +1,160 @@
+/*==================================*/
+/* Nombre: Carlos Eduardo Don Juan Dominguez */
+/* Fecha: 04/12/2026 */
+/*==================================*/
+/* CONFIGURACIÓN DE ESTILO CSS PARA MERCH FRESH */
+/*==================================*/
+
+/* Reset de los estilos */
+*{
+    margin:0;
+    padding:0;
+}
+
+html { 
+    scroll-behavior: smooth; 
+}
+
+/* Paleta de colores de mi diseño */
+:root{
+    --negro: #000000;
+    --azul: #0066FF;
+    --blanco: #FFFFFF;
+    --morado: #A020F0;
+    --amarillo: #FFD700;
+
+}
+
+/* ESTILOS PAGINA PRINCIPAL */
+body {
+  margin: 0;
+  font-family: "Schibsted Grotesk", sans-serif; /* un tipo de letra especial */
+  color: var(--azul);
+  background: var(--blanco);
+  overflow-x: hidden;
+}
+
+
+/* ENCABEZADO Y MENU DE NAVEGACIÓN */
+.site-header {
+  width: 100%;
+  min-height: 84px;
+  padding: 10px 20 px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  z-index: 20;
+  background: var(--color-background);
+}
+
+.container { 
+    width: min(1100px, calc(100% - 2rem));
+     margin: 0 auto; }
+
+.header-merch-fresh {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+/*logo-IMAGEN */
+.logo-merch-fresh{
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0; /* Evita que el menú aplaste el logo */
+}
+
+
+.logo-merch-fresh img {
+  height: 80px;       /* Ajusta entre 40px y 60px según el diseño de tu logo */
+  width: auto;     
+  max-width: 130px; 
+  object-fit: contain;
+}
+
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+
+.main-nav__link {
+  color: #c9c9c9;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: color 250ms ease;
+}
+
+
+.main-nav__link:hover,
+.main-nav__link:focus-visible {
+  color: #ffffff;
+}
+
+
+/* Botón hamburguesa: se muestra solo en móvil. */
+.menu-toggle {
+  width: 42px;
+  height: 42px;
+  border: 1px solid #3a3a3a;
+  border-radius: 50%;
+  background: transparent;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+
+.menu-toggle__line {
+  width: 16px;
+  height: 1px;
+  background: #ffffff;
+  transition: transform 200ms ease;
+}
+
+
+.menu-toggle.is-open .menu-toggle__line:first-child {
+  transform: translateY(3px) rotate(45deg);
+}
+
+
+.menu-toggle.is-open .menu-toggle__line:last-child {
+  transform: translateY(-3px) rotate(-45deg);
+}
+
+
+.mobile-nav {
+  position: absolute;
+  top: 84px;
+  right: var(--page-gutter);
+  z-index: 30;
+  min-width: 180px;
+  padding: 18px;
+  background: #1a1a1a;
+  border: 1px solid #353535;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+
+.mobile-nav[hidden] {
+  display: none;
+}
+
+
+.mobile-nav a {
+  color: #ffffff;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
