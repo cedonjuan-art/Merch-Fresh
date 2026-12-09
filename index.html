@@ -1,168 +1,371 @@
- <!-- Carlos Eduardo Don Juan Dominguez -->
-<!-- Programcaión y arquitectura web-->
+
+<!-- Carlos Eduardo Don Juan Dominguez -->
+<!-- Programación y arquitectura web -->
 <!-- Entregable 4 y 5 -->
+<!-- 4 de diciembre de 2026 -->
 
-<!-- Entregable 4-->
- <!-- 4 de diciembre 2026-->
- <!DOCTYPE html>
-<html>
+<!DOCTYPE html>
+<html lang="es">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="description" content="Tienda online de ropa">
-  <meta name="author" content="Carlos Don Juan">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Merch Fresh</title>
 
-<!--Enlaces para el tipo de la letra-->
+    <!-- META DATOS -->
+    <meta charset="UTF-8">
+    <meta name="description" content="Tienda online de ropa Merch Fresh">
+    <meta name="author" content="Carlos Don Juan">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<!--ENLACE PARA EL ESTILO, es decir el style.css-->
-<link rel="stylesheet" href="css/style.css">
+    <title>Merch Fresh</title>
+
+    <!-- ICONO DE LA PÁGINA -->
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+
+    <!-- ESTILOS DE LOS ICONOS -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- ESTILOS CSS -->
+    <link rel="stylesheet" href="css/style.css">
 
 </head>
-<!--=========INICIO DEL BODY============-->
-<body>
-<!--Encabezado y barra de navegación-->
-<header class="site-header" id="inicio-merch-fresh">
-   <!--Aqui va el logo de mi negocio-->
-   <div class="container header-merch-fresh">
-      <a href="#inicio" class="logo-merch-fresh">
-        <img src="img/logo.png" alt="Logo de Merch Fresh">
-      </a>
 
-<!--Aqui van las opciones de navegación-->
-    <nav class="main-nav" aria-label="Navegación principal">
-      <a class="main-nav__link" href="#inicio">Inicio</a>
-      <a class="main-nav__link" href="#Productos">Productos</a>
-      <a class="main-nav__link" href="#contacto">Contacto</a>
+<body>
+
+    <!-- ENCABEZADO Y BARRA DE NAVEGACIÓN -->
+    <header class="site-header" id="inicio-merch-fresh">
+
+        <div class="container header-merch-fresh">
+
+            <!-- LOGO DE LA EMPRESA -->
+            <a href="#inicio" class="logo-merch-fresh">
+                <img src="img/logo.png" alt="Logo de Merch Fresh">
+            </a>
+
+            <!-- OPCIONES DE NAVEGACIÓN -->
+            <nav class="main-nav" aria-label="Navegación principal">
+
+                <a class="main-nav__link" href="#inicio">Inicio</a>
+                <a class="main-nav__link" href="#galeria">Galería</a>
+
+            </nav>
+
+            <!-- BOTÓN PARA PANTALLAS PEQUEÑAS -->
+            <button class="menu-toggle"
+                    type="button"
+                    aria-label="Abrir menú"
+                    aria-expanded="false"
+                    aria-controls="menu-principal">
+
+                <span class="menu-toggle__line"></span>
+                <span class="menu-toggle__line"></span>
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- MENÚ DESPLEGABLE MÓVIL -->
+    <nav class="mobile-nav"
+         id="menu-principal"
+         aria-label="Menú móvil"
+         hidden>
+
+        <a href="#inicio">Inicio</a>
+        <a href="#galeria">Galería</a>
+
     </nav>
 
 
-    <!-- MODAL para pantallas pequeñas -->
-    <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
-      <span class="menu-toggle__line"></span>
-      <span class="menu-toggle__line"></span>
-    </button>
-    </div>
-  </header>
+    <!-- SECCIÓN PRINCIPAL -->
+    <main>
+
+        <!-- PRESENTACIÓN DE MERCH FRESH -->
+        <section class="intro"
+                 aria-labelledby="intro-title"
+                 id="inicio">
+
+            <h1 class="intro-title" id="intro-title">
+                MÁS QUE MODA
+                <br>
+                <span>ES UN ESTILO DE VIDA</span>
+            </h1>
+
+            <p class="intro-description">
+                Descubre prendas únicas que expresan tu personalidad,
+                creatividad y estilo.
+            </p>
+
+        </section>
 
 
-<!-- Menú desplegable móvil. para el modal. -->
-  <nav class="mobile-nav" id="menu-principal" aria-label="Menú móvil" hidden>
-    <a href="#inicio">Inicio</a>
-    <a href="#Productos">Productos</a>
-    <a href="#contacto">Contacto</a>
-  </nav>
-
-  <main>
-    <!--Sección inicio del hero-->
-    <section class="intro" aria-labelledby="intro-title" id="inicio">
-      <h1 class="intro-title" id="intro-title">MÁS QUE MODA<br><span>ES UN ESTILO DE VIDA</span></h1>
-      <p class="intro-description">Descubre el potencial de conectar tecnología con propósito</p>
-    </section>
-
-<!--Sección del hero: video y las dos imagenes-->
- <section class="gallery" id="galeria" aria-label="Galería principal">
-<!--Aqui va el video y las dos imagenes-->
+        <!-- GALERÍA PRINCIPAL: VIDEO Y DOS IMÁGENES -->
+        <section class="gallery"
+                 id="galeria"
+                 aria-label="Galería principal">
 
 
+            <!-- IMAGEN 1 -->
+            <article class="media-card">
 
-<!--  IMAGEN 1-->
-    <article class="media-card"> 
-        <!-- Reemplaza trayectoria.jpg por el nombre de tu fotografía. -->
-<img
-          class="media-card__media media-card__image"
-          src="img/Foto 3.png"
-          alt="Estilo Baggy comodo y moderno"
-          loading="lazy">
+                <img
+                    class="media-card__media media-card__image"
+                    src="img/Foto 3.png"
+                    alt="Diseños de ropa Merch Fresh"
+                    loading="lazy">
+
+                <div class="media-card__shade" aria-hidden="true"></div>
+
+                <div class="media-card__content">
+
+                    <p class="media-card__number">TRAYECTORIA</p>
+
+                    <h2 class="media-card__title">
+                        El camino
+                        <br>
+                        recorrido
+                    </h2>
+
+                    <a class="media-card__link" href="#galeria">
+                        Conoce más
+                        <span aria-hidden="true">↗</span>
+                    </a>
+
+                </div>
+
+            </article>
 
 
+            <!-- VIDEO -->
+            <article class="media-card media-card-video" data-video-card>
+
+                <video
+                    class="media-card__media"
+                    data-hover-video
+                    muted
+                    loop
+                    playsinline
+                    preload="metadata"
+                    poster="img/Foto 2.png"
+                    aria-label="Video de presentación de Merch Fresh">
+
+                    <source src="img/hero.mp4" type="video/mp4">
+
+                    Tu navegador no puede reproducir este video.
+
+                </video>
+
+                <!-- CAPA OSCURA -->
+                <div class="media-card__shade" aria-hidden="true"></div>
+
+                <!-- TEXTO DEL VIDEO -->
+                <div class="media-card__content">
+
+                    <p class="media-card__number">MERCH FRESH</p>
+
+                    <h2 class="media-card__title">
+                        Más que ropa
+                        <br>
+                        Un estilo único
+                    </h2>
+
+                </div>
+
+                <!-- BOTÓN DEL VIDEO -->
+                <button class="video-toggle"
+                        type="button"
+                        data-video-toggle
+                        aria-label="Reproducir video"
+                        aria-pressed="false">
+
+                    <span class="video-toggle__icon"
+                          data-toggle-icon
+                          aria-hidden="true">▶</span>
+
+                    <span class="video-toggle__text"
+                          data-toggle-text>
+                        Reproducir video
+                    </span>
+
+                </button>
+
+            </article>
 
 
-        <div class="media-card__shade" aria-hidden="true"></div>
+            <!-- IMAGEN 2 -->
+            <article class="media-card">
+
+                <img
+                    class="media-card__media media-card__image"
+                    src="img/Foto 2.png"
+                    alt="Estilo y diseños de Merch Fresh"
+                    loading="lazy">
+
+                <div class="media-card__shade" aria-hidden="true"></div>
+
+                <div class="media-card__content">
+
+                    <p class="media-card__number">03</p>
+
+                    <h2 class="media-card__title">
+                        Proyectos
+                        <br>
+                        Ideas que inspiran
+                    </h2>
+
+                    <a class="media-card__link" href="#galeria">
+                        Ver más
+                        <span aria-hidden="true">↗</span>
+                    </a>
+
+                </div>
+
+            </article>
+
+        </section>
+
+    </main>
 
 
+    <!-- SECCIÓN FOOTER -->
+    <footer class="footer-merch-fresh">
+
+        <!-- LOGO Y ENLACES -->
+        <div class="container footer-grid">
+
+            <!-- LOGO DEL FOOTER -->
+            <div class="footer-logo">
+
+                <img
+                    src="img/logo.png"
+                    alt="Logo de Merch Fresh">
+
+            </div>
 
 
-        <div class="media-card__content">
-          <p class="media-card__number"> TRAYECTORIA</p>
-          <h2 class="media-card__title">EL CAMINO<br>RECORRIDO</h2>
-          <a class="media-card__link" href="#contacto">Conocer más <span aria-hidden="true">↗</span></a>
+            <!-- COLUMNAS DEL FOOTER -->
+            <div class="footer-links">
+
+
+                <!-- MERCH FRESH -->
+                <div class="footer-col">
+
+                    <h4>MERCH FRESH</h4>
+
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#galeria">Galería</a></li>
+                    </ul>
+
+                </div>
+
+
+                <!-- QUIÉNES SOMOS -->
+                <div class="footer-col">
+
+                    <h4>QUIÉNES SOMOS</h4>
+
+                    <p>
+                        Somos una marca de ropa con diseños modernos
+                        inspirados en la cultura mexicana, creada para
+                        expresar creatividad, personalidad y estilo.
+                    </p>
+
+                </div>
+
+
+                <!-- REDES SOCIALES -->
+                <div class="footer-col">
+
+                    <h4>REDES SOCIALES</h4>
+
+                    <ul>
+
+                        <li>
+                            <a href="https://www.facebook.com/share/1CdJdhSgzk/?mibextid=wwXIfr"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Facebook
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.instagram.com/x.carlos.mx?evlk=bmVmZTh2N3F1dXRv&utm_source=qr"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Instagram
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.tiktok.com/@x.carlos.mx?_r=1&_t=ZS-9BjEqaGbPst"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                TikTok
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
         </div>
-      </article>
-
-    <!-- VIDEO -->
-
-     <article class="media-card media-cardvideo" data-video-card>
-        <!-- Sustituye el archivo de video por el tuyo. Se recomienda MP4  -->
-        <video
-          class="media-card media-card-video"
-          data-hover-video
-          muted
-          loop
-          playsinline
-          preload="metadata"
-          poster="img/hero.mp4"
-          aria-label="Video de presentación">
-          <source src="img/hero.mp4" type="video/mp4">
-          Tu navegador no puede reproducir este video.
-        </video>
 
 
+        <!-- ICONOS DE REDES SOCIALES -->
+        <div class="footer-social">
 
+            <div class="container social-icons">
 
-        <!-- Capa oscura que permite leer el texto sobre el video -->
-        <div class="media-card__shade" aria-hidden="true"></div>
+                <a href="https://www.facebook.com/share/1CdJdhSgzk/?mibextid=wwXIfr"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Facebook">
 
+                    <i class="fa-brands fa-facebook-f"></i>
 
+                </a>
 
+                <a href="https://www.instagram.com/x.carlos.mx?evlk=bmVmZTh2N3F1dXRv&utm_source=qr"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Instagram">
 
-        <!-- Texto que aparece sobre el panel -->
-        <div class="media-card__content">
-          <p class="media-card__number"> TECHIY</p>
-          <h2 class="media-card__title">MÁS ALLÁ<br>QUE TECNOLOGÍA</h2>
-          <a class="media-card__link" href="#contacto">Descubrir <span aria-hidden="true">↗</span></a>
+                    <i class="fa-brands fa-instagram"></i>
+
+                </a>
+
+                <a href="https://www.tiktok.com/@x.carlos.mx?_r=1&_t=ZS-9BjEqaGbPst"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="TikTok">
+
+                    <i class="fa-brands fa-tiktok"></i>
+
+                </a>
+
+            </div>
+
         </div>
 
 
+        <!-- COPYRIGHT -->
+        <div class="footer-bottom">
 
+            <div class="container">
+                &copy; <span id="anio"></span> Merch Fresh. Todos los derechos reservados.
+            </div>
 
-        <!-- Control visible en pantallas táctiles y accesible con teclado -->
-        <button class="video-toggle" type="button" data-video-toggle aria-label="Reproducir video" aria-pressed="false">
-          <span class="video-toggle__icon" data-toggle-icon aria-hidden="true">▶</span>
-          <span class="video-toggle__text" data-toggle-text>Reproducir video</span>
-        </button>
-      </article>
-    
-<!--IMAGEN 2-->
- <article class="media-card">
-        <!-- Reemplaza proyectos.jpg por el nombre de tu fotografía. -->
-        <img
-          class="media-card__media media-card__image"
-          src="img/Foto 2.png"
-          alt="Moda para todo tipo de gustos"
-          loading="lazy">
-
-
-
-
-        <div class="media-card__shade" aria-hidden="true"></div>
-
-
-
-
-        <div class="media-card__content">
-          <p class="media-card__number">03 / PROYECTOS</p>
-          <h2 class="media-card__title">IDEAS QUE<br>INSPIRAN</h2>
-          <a class="media-card__link" href="#contacto">Ver proyectos <span aria-hidden="true">↗</span></a>
         </div>
-      </article>
 
-</section>
-</main>
+    </footer>
 
 
-<script src="js/script.js"></script>
-
+    <!-- JAVASCRIPT DE LA PÁGINA -->
+    <script src="js/script.js"></script>
 
 </body>
 

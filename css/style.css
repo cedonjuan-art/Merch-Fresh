@@ -1,415 +1,648 @@
+
 /*==================================*/
 /* Nombre: Carlos Eduardo Don Juan Dominguez */
 /* Fecha: 04/12/2026 */
-/*==================================*/
 /* CONFIGURACIÓN DE ESTILO CSS PARA MERCH FRESH */
 /*==================================*/
 
-/* Reset de los estilos */
-*{
-    margin:0;
-    padding:0;
+
+/* RESET DE LOS ESTILOS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-html { 
-    scroll-behavior: smooth; 
+html {
+    scroll-behavior: smooth;
 }
 
-/* Paleta de colores de mi diseño */
-:root{
+/* PALETA DE COLORES DE MERCH FRESH */
+:root {
     --negro: #000000;
     --azul: #0066FF;
     --blanco: #FFFFFF;
     --morado: #A020F0;
     --amarillo: #FFD700;
 
+    --page-gutter: clamp(16px, 4vw, 48px);
+    --color-background: var(--negro);
+    --color-muted: #c9c9c9;
+    --color-panel: var(--negro);
 }
 
-/* ESTILOS PAGINA PRINCIPAL */
+
+/*==================================*/
+/* ESTILOS DE LA PÁGINA PRINCIPAL */
+/*==================================*/
+
 body {
-  margin: 0;
-  font-family: "Schibsted Grotesk", sans-serif; /* un tipo de letra especial */
-  color: var(--azul);
-  background: var(--blanco);
-  overflow-x: hidden;
+    margin: 0;
+    font-family: "Schibsted Grotesk", sans-serif;
+    color: var(--azul);
+    background: var(--blanco);
+    overflow-x: hidden;
 }
 
 
-/* ENCABEZADO Y MENU DE NAVEGACIÓN */
+/*==================================*/
+/* ENCABEZADO Y MENÚ DE NAVEGACIÓN */
+/*==================================*/
+
 .site-header {
-  width: 100%;
-  min-height: 84px;
-  padding: 10px 20 px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  position: relative;
-  z-index: 20;
-  background: var(--color-background);
+    width: 100%;
+    min-height: 84px;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    z-index: 20;
+    background: var(--negro);
 }
 
-.container { 
+.container {
     width: min(1100px, calc(100% - 2rem));
-     margin: 0 auto; }
+    margin: 0 auto;
+}
 
 .header-merch-fresh {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
 }
 
-/*logo-IMAGEN */
-.logo-merch-fresh{
-  display: inline-flex;
-  align-items: center;
-  flex-shrink: 0; /* Evita que el menú aplaste el logo */
-}
 
+/* LOGO */
+.logo-merch-fresh {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+}
 
 .logo-merch-fresh img {
-  height: 80px;       /* Ajusta entre 40px y 60px según el diseño de tu logo */
-  width: auto;     
-  max-width: 130px; 
-  object-fit: contain;
+    height: 80px;
+    width: auto;
+    max-width: 130px;
+    object-fit: contain;
 }
 
 
+/* NAVEGACIÓN */
 .main-nav {
-  display: flex;
-  align-items: center;
-  gap: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
 }
-
 
 .main-nav__link {
-  color: #c9c9c9;
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  transition: color 250ms ease;
+    color: var(--blanco);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: color 250ms ease;
 }
-
 
 .main-nav__link:hover,
 .main-nav__link:focus-visible {
-  color: #ffffff;
+    color: var(--amarillo);
 }
 
 
-/* Botón hamburguesa: se muestra solo en móvil. */
+/* BOTÓN HAMBURGUESA */
 .menu-toggle {
-  width: 42px;
-  height: 42px;
-  border: 1px solid #3a3a3a;
-  border-radius: 50%;
-  background: transparent;
-  display: none;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 5px;
-  cursor: pointer;
+    width: 42px;
+    height: 42px;
+    border: 1px solid #3a3a3a;
+    border-radius: 50%;
+    background: transparent;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    cursor: pointer;
 }
-
 
 .menu-toggle__line {
-  width: 16px;
-  height: 1px;
-  background: #ffffff;
-  transition: transform 200ms ease;
+    width: 16px;
+    height: 1px;
+    background: var(--blanco);
+    transition: transform 200ms ease;
 }
-
 
 .menu-toggle.is-open .menu-toggle__line:first-child {
-  transform: translateY(3px) rotate(45deg);
+    transform: translateY(3px) rotate(45deg);
 }
-
 
 .menu-toggle.is-open .menu-toggle__line:last-child {
-  transform: translateY(-3px) rotate(-45deg);
+    transform: translateY(-3px) rotate(-45deg);
 }
 
 
+/* MENÚ MÓVIL */
 .mobile-nav {
-  position: absolute;
-  top: 84px;
-  right: var(--page-gutter);
-  z-index: 30;
-  min-width: 180px;
-  padding: 18px;
-  background: #1a1a1a;
-  border: 1px solid #353535;
-  display: flex;
-  flex-direction: column;
-  gap: 18px;
+    position: absolute;
+    top: 84px;
+    right: var(--page-gutter);
+    z-index: 30;
+    min-width: 180px;
+    padding: 18px;
+    background: var(--negro);
+    border: 1px solid #353535;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
 }
-
 
 .mobile-nav[hidden] {
-  display: none;
+    display: none;
 }
-
 
 .mobile-nav a {
-  color: #ffffff;
-  font-size: 11px;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
+    color: var(--blanco);
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    text-decoration: none;
 }
 
-/*==================SECCIÓN PRINCIPAL===================*/
+.mobile-nav a:hover {
+    color: var(--amarillo);
+}
 
-/* Main Intro */
+
+/*==================================*/
+/* SECCIÓN PRINCIPAL */
+/*==================================*/
 
 .intro {
-  padding: clamp(48px, 8vh, 90px) var(--page-gutter) 38px;
-  text-align: center;
+    padding: clamp(48px, 8vh, 90px) var(--page-gutter) 38px;
+    text-align: center;
 }
-
-
-
 
 .intro-eyebrow,
 .contact-eyebrow {
-  margin-bottom: 18px;
-  color: var(--color-muted);
-  font-size: 15px;
-  font-weight: 600;
-  letter-spacing: 4px;
+    margin-bottom: 18px;
+    color: var(--azul);
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 4px;
 }
-
-
-
 
 .intro-title {
-  font-size: clamp(38px, 6vw, 78px);
-  font-weight: 800;
-  line-height: 0.98;
-  letter-spacing: -3px;
-  
+    font-size: clamp(38px, 6vw, 78px);
+    font-weight: 800;
+    line-height: 0.98;
+    letter-spacing: -3px;
+    color: var(--azul);
 }
-
-
-
 
 .intro-title span {
-  color: #000000;
+    color: var(--negro);
 }
-
-
-
 
 .intro-description {
-  max-width: 520px;
-  margin: 20px auto 0;
-  color: var(--verde);
-  font-size: 12px;
-  line-height: 1.8;
+    max-width: 520px;
+    margin: 20px auto 0;
+    color: var(--azul);
+    font-size: 12px;
+    line-height: 1.8;
 }
 
-/* Configuración del video y las dos imagenes del hero */
+
+/*==================================*/
+/* GALERÍA: VIDEO Y DOS IMÁGENES */
+/*==================================*/
+
 .gallery video,
 .gallery img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
 }
-
 
 .gallery {
-  width: 100%;
-  padding: 0 var(--page-gutter);
-  display: grid;
-  /* El panel de video es un poco más ancho que las dos imágenes. */
-  grid-template-columns: 1.25fr 1fr 1fr;
-  gap: 12px;
-  align-items: stretch;
+    width: 100%;
+    padding: 0 var(--page-gutter);
+    display: grid;
+    grid-template-columns: 1.25fr 1fr 1fr;
+    gap: 12px;
+    align-items: stretch;
 }
 
 
-/* Cada tarjeta funciona como una ventana visual. */
+/* TARJETAS */
 .media-card {
-  min-width: 0;
-  height: clamp(440px, 65vw, 690px);
-  position: relative;
-  overflow: hidden;
-  isolation: isolate;
-  background: var(--color-panel);
+    min-width: 0;
+    height: clamp(440px, 65vw, 690px);
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    background: var(--color-panel);
 }
 
 
-/* Imagen o video ocupan todo el espacio de la tarjeta. */
+/* IMÁGENES Y VIDEO */
 .media-card__media {
-  width: 100%;
-  height: 100%;
-  position: absolute;
-  inset: 0;
-  display: block;
-  object-fit: cover;
-  object-position: center;
-  /* Estado inicial: desaturado y un poco oscuro. */
-  filter: grayscale(100%) brightness(0.62) contrast(0.95);
-  transform: scale(1.015);
-  transition:
-    filter 700ms ease,
-    transform 1000ms cubic-bezier(0.2, 0.7, 0.2, 1);
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    filter: grayscale(100%) brightness(0.62) contrast(0.95);
+    transform: scale(1.015);
+    transition:
+        filter 700ms ease,
+        transform 1000ms cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
 
-/* Capa gris/negra encima de la fotografía para crear el aspecto cinematográfico. */
+/* CAPA OSCURA */
 .media-card__shade {
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  pointer-events: none;
-  background: linear-gradient(
-    180deg,
-    rgba(0, 0, 0, 0.04) 5%,
-    rgba(0, 0, 0, 0.12) 42%,
-    rgba(0, 0, 0, 0.78) 100%
-  );
-  opacity: 0.92;
-  transition: opacity 600ms ease;
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background: linear-gradient(
+        180deg,
+        rgba(0, 0, 0, 0.04) 5%,
+        rgba(0, 0, 0, 0.12) 42%,
+        rgba(0, 0, 0, 0.78) 100%
+    );
+    opacity: 0.92;
+    transition: opacity 600ms ease;
 }
 
 
-/* Texto y enlaces se sitúan por encima de la capa oscura. */
+/* CONTENIDO DE LAS TARJETAS */
 .media-card__content {
-  position: absolute;
-  z-index: 2;
-  right: 24px;
-  bottom: 30px;
-  left: 24px;
-  transition: transform 500ms ease;
+    position: absolute;
+    z-index: 2;
+    right: 24px;
+    bottom: 30px;
+    left: 24px;
+    transition: transform 500ms ease;
 }
-
 
 .media-card__number {
-  margin-bottom: 14px;
-  color: #d0d0d0;
-  font-size: 9px;
-  font-weight: 600;
-  letter-spacing: 2.5px;
+    margin-bottom: 14px;
+    color: var(--amarillo);
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
 }
-
 
 .media-card__title {
-  color: #ffffff;
-  font-size: clamp(21px, 2.2vw, 35px);
-  font-weight: 800;
-  line-height: 1.05;
-  letter-spacing: -1px;
+    color: var(--blanco);
+    font-size: clamp(21px, 2.2vw, 35px);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -1px;
 }
-
 
 .media-card__link {
-  width: fit-content;
-  margin-top: 22px;
-  padding-bottom: 7px;
-  display: inline-flex;
-  align-items: center;
-  gap: 16px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.65);
-  color: #ffffff;
-  font-size: 9px;
-  font-weight: 600;
-  letter-spacing: 1.8px;
-  text-transform: uppercase;
-  transition: gap 250ms ease, border-color 250ms ease;
+    width: fit-content;
+    margin-top: 22px;
+    padding-bottom: 7px;
+    display: inline-flex;
+    align-items: center;
+    gap: 16px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.65);
+    color: var(--blanco);
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: gap 250ms ease, border-color 250ms ease;
 }
-
 
 .media-card__link:hover,
 .media-card__link:focus-visible {
-  gap: 25px;
-  border-color: #ffffff;
+    gap: 25px;
+    border-color: var(--blanco);
 }
-
 
 .media-card__link span {
-  font-size: 16px;
-  line-height: 0.8;
+    font-size: 16px;
+    line-height: 0.8;
 }
 
 
-/* ---------------------------------------------------------
-  EFECTO HOVER: RECUPERAR COLOR Y ACERCAR LA IMAGEN
-   --------------------------------------------------------- */
+/* EFECTO HOVER */
 .media-card:hover .media-card__media,
 .media-card:focus-within .media-card__media,
 .media-card.is-playing .media-card__media {
-  filter: grayscale(0%) brightness(1) contrast(1);
-  transform: scale(1.07);
+    filter: grayscale(0%) brightness(1) contrast(1);
+    transform: scale(1.07);
 }
-
 
 .media-card:hover .media-card__shade,
 .media-card:focus-within .media-card__shade,
 .media-card.is-playing .media-card__shade {
-  opacity: 0.72;
+    opacity: 0.72;
 }
-
 
 .media-card:hover .media-card__content,
 .media-card:focus-within .media-card__content {
-  transform: translateY(-5px);
+    transform: translateY(-5px);
 }
 
 
-/* =========================================================
-   BOTÓN DE REPRODUCCIÓN DEL VIDEO
-   ========================================================= */
+/*==================================*/
+/* BOTÓN DE REPRODUCCIÓN DEL VIDEO */
+/*==================================*/
+
 .video-toggle {
-  position: absolute;
-  z-index: 4;
-  top: 20px;
-  right: 20px;
-  min-height: 38px;
-  padding: 0 13px;
-  border: 1px solid rgba(255, 255, 255, 0.65);
-  border-radius: 30px;
-  background: rgba(0, 0, 0, 0.35);
-  color: #ffffff;
-  display: none;
-  align-items: center;
-  gap: 9px;
-  cursor: pointer;
-  backdrop-filter: blur(8px);
-  transition: background 200ms ease;
+    position: absolute;
+    z-index: 4;
+    top: 20px;
+    right: 20px;
+    min-height: 38px;
+    padding: 0 13px;
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    border-radius: 30px;
+    background: rgba(0, 0, 0, 0.35);
+    color: var(--blanco);
+    display: none;
+    align-items: center;
+    gap: 9px;
+    cursor: pointer;
+    backdrop-filter: blur(8px);
+    transition: background 200ms ease;
 }
-
 
 .video-toggle:hover,
 .video-toggle:focus-visible {
-  background: rgba(0, 0, 0, 0.75);
+    background: rgba(0, 0, 0, 0.75);
 }
-
 
 .video-toggle__icon {
-  font-size: 10px;
+    font-size: 10px;
 }
-
 
 .video-toggle__text {
-  font-size: 9px;
-  font-weight: 600;
-  letter-spacing: 1px;
-  text-transform: uppercase;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
 }
 
-
-/* En equipos que no tienen hover, el botón se muestra siempre. */
+/* EQUIPOS SIN HOVER */
 @media (hover: none), (pointer: coarse) {
-  .video-toggle {
+    .video-toggle {
+        display: inline-flex;
+    }
+}
+
+/* NAVEGACIÓN CON TECLADO */
+.media-card-video:focus-within .video-toggle {
     display: inline-flex;
-  }
 }
 
 
-/* También se muestra al navegar con teclado. */
-.media-card-video:focus-within .video-toggle {
-  display: inline-flex;
+/*==================================*/
+/* FOOTER DE MERCH FRESH */
+/*==================================*/
+
+.footer-merch-fresh {
+    width: 100%;
+    background: var(--negro);
+    color: var(--blanco);
+    padding: 2rem 0 1rem;
+    margin-top: 4rem;
+    font-family: "Schibsted Grotesk", sans-serif;
+}
+
+
+/* CONTENEDOR DEL LOGO Y LAS COLUMNAS */
+.footer-grid {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 3rem 0 2rem;
+    gap: 2rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+
+/* LOGO DEL FOOTER A LA IZQUIERDA */
+.footer-logo {
+    flex-shrink: 0;
+}
+
+.footer-logo img {
+    width: auto;
+    max-width: 180px;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* COLUMNAS DEL FOOTER A LA DERECHA */
+.footer-links {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: flex-end;
+    align-items: flex-start;
+    gap: 3rem;
+    margin-left: auto;
+}
+
+
+/* CADA COLUMNA */
+.footer-col {
+    min-width: 120px;
+    max-width: 220px;
+}
+
+.footer-col h4 {
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    font-weight: 700;
+    color: var(--amarillo);
+    margin-bottom: 0.7rem;
+    text-transform: uppercase;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-col li {
+    margin-bottom: 0.3rem;
+}
+
+.footer-col p {
+    color: var(--blanco);
+    font-size: 0.85rem;
+    line-height: 1.7;
+}
+
+.footer-col a {
+    color: var(--blanco);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.footer-col a:hover {
+    color: var(--amarillo);
+}
+
+
+/*==================================*/
+/* REDES SOCIALES */
+/*==================================*/
+
+.footer-social {
+    padding: 1.5rem 0;
+    background: var(--negro);
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.social-icons a {
+    color: var(--blanco);
+    border: 1.5px solid var(--blanco);
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.social-icons a i {
+    color: var(--blanco);
+    font-size: 16px;
+}
+
+.social-icons a:hover {
+    border-color: var(--amarillo);
+    color: var(--amarillo);
+    transform: scale(1.05);
+}
+
+.social-icons a:hover i {
+    color: var(--amarillo);
+}
+
+
+/*==================================*/
+/* DERECHOS DE AUTOR */
+/*==================================*/
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+    padding: 1rem 0;
+    font-size: 0.85rem;
+    color: var(--blanco);
+    background: var(--negro);
+}
+
+
+/*==================================*/
+/* DISEÑO RESPONSIVE */
+/*==================================*/
+
+@media (max-width: 900px) {
+
+    .gallery {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .media-card {
+        height: 480px;
+    }
+
+    .footer-links {
+        gap: 1.5rem;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    /* MENÚ */
+    .main-nav {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    /* GALERÍA */
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .media-card {
+        height: 480px;
+    }
+
+    /* FOOTER */
+    .footer-grid {
+        flex-direction: column;
+        flex-wrap: wrap;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-logo img {
+        max-width: 150px;
+    }
+
+    .footer-links {
+        width: 100%;
+        margin-left: 0;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 2rem;
+    }
+
+    .footer-col {
+        text-align: center;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .intro-title {
+        letter-spacing: -1.5px;
+    }
+
+    .media-card {
+        height: 420px;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+    }
+
 }
