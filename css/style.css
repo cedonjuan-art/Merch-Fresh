@@ -1,12 +1,14 @@
-
 /*==================================*/
 /* Nombre: Carlos Eduardo Don Juan Dominguez */
 /* Fecha: 04/12/2026 */
-/* CONFIGURACIÓN DE ESTILO CSS PARA MERCH FRESH */
+/* CONFIGURACIÓN CSS PARA MERCH FRESH */
 /*==================================*/
 
 
+/*==================================*/
 /* RESET DE LOS ESTILOS */
+/*==================================*/
+
 * {
     margin: 0;
     padding: 0;
@@ -17,7 +19,11 @@ html {
     scroll-behavior: smooth;
 }
 
-/* PALETA DE COLORES DE MERCH FRESH */
+
+/*==================================*/
+/* PALETA DE COLORES */
+/*==================================*/
+
 :root {
     --negro: #000000;
     --azul: #0066FF;
@@ -33,7 +39,7 @@ html {
 
 
 /*==================================*/
-/* ESTILOS DE LA PÁGINA PRINCIPAL */
+/* ESTILOS GENERALES */
 /*==================================*/
 
 body {
@@ -44,9 +50,14 @@ body {
     overflow-x: hidden;
 }
 
+.container {
+    width: min(1100px, calc(100% - 2rem));
+    margin: 0 auto;
+}
+
 
 /*==================================*/
-/* ENCABEZADO Y MENÚ DE NAVEGACIÓN */
+/* ENCABEZADO Y MENÚ */
 /*==================================*/
 
 .site-header {
@@ -61,11 +72,6 @@ body {
     background: var(--negro);
 }
 
-.container {
-    width: min(1100px, calc(100% - 2rem));
-    margin: 0 auto;
-}
-
 .header-merch-fresh {
     display: flex;
     align-items: center;
@@ -75,6 +81,7 @@ body {
 
 
 /* LOGO */
+
 .logo-merch-fresh {
     display: inline-flex;
     align-items: center;
@@ -90,6 +97,7 @@ body {
 
 
 /* NAVEGACIÓN */
+
 .main-nav {
     display: flex;
     align-items: center;
@@ -113,6 +121,7 @@ body {
 
 
 /* BOTÓN HAMBURGUESA */
+
 .menu-toggle {
     width: 42px;
     height: 42px;
@@ -144,6 +153,7 @@ body {
 
 
 /* MENÚ MÓVIL */
+
 .mobile-nav {
     position: absolute;
     top: 84px;
@@ -215,7 +225,7 @@ body {
 
 
 /*==================================*/
-/* GALERÍA: VIDEO Y DOS IMÁGENES */
+/* GALERÍA PRINCIPAL */
 /*==================================*/
 
 .gallery video,
@@ -237,6 +247,7 @@ body {
 
 
 /* TARJETAS */
+
 .media-card {
     min-width: 0;
     height: clamp(440px, 65vw, 690px);
@@ -248,6 +259,7 @@ body {
 
 
 /* IMÁGENES Y VIDEO */
+
 .media-card__media {
     width: 100%;
     height: 100%;
@@ -258,6 +270,7 @@ body {
     object-position: center;
     filter: grayscale(100%) brightness(0.62) contrast(0.95);
     transform: scale(1.015);
+
     transition:
         filter 700ms ease,
         transform 1000ms cubic-bezier(0.2, 0.7, 0.2, 1);
@@ -265,23 +278,27 @@ body {
 
 
 /* CAPA OSCURA */
+
 .media-card__shade {
     position: absolute;
     inset: 0;
     z-index: 1;
     pointer-events: none;
+
     background: linear-gradient(
         180deg,
         rgba(0, 0, 0, 0.04) 5%,
         rgba(0, 0, 0, 0.12) 42%,
         rgba(0, 0, 0, 0.78) 100%
     );
+
     opacity: 0.92;
     transition: opacity 600ms ease;
 }
 
 
 /* CONTENIDO DE LAS TARJETAS */
+
 .media-card__content {
     position: absolute;
     z-index: 2;
@@ -311,16 +328,20 @@ body {
     width: fit-content;
     margin-top: 22px;
     padding-bottom: 7px;
+
     display: inline-flex;
     align-items: center;
     gap: 16px;
+
     border-bottom: 1px solid rgba(255, 255, 255, 0.65);
+
     color: var(--blanco);
     font-size: 9px;
     font-weight: 600;
     letter-spacing: 1.8px;
     text-transform: uppercase;
     text-decoration: none;
+
     transition: gap 250ms ease, border-color 250ms ease;
 }
 
@@ -337,6 +358,7 @@ body {
 
 
 /* EFECTO HOVER */
+
 .media-card:hover .media-card__media,
 .media-card:focus-within .media-card__media,
 .media-card.is-playing .media-card__media {
@@ -367,13 +389,17 @@ body {
     right: 20px;
     min-height: 38px;
     padding: 0 13px;
+
     border: 1px solid rgba(255, 255, 255, 0.65);
     border-radius: 30px;
+
     background: rgba(0, 0, 0, 0.35);
     color: var(--blanco);
+
     display: none;
     align-items: center;
     gap: 9px;
+
     cursor: pointer;
     backdrop-filter: blur(8px);
     transition: background 200ms ease;
@@ -395,7 +421,9 @@ body {
     text-transform: uppercase;
 }
 
+
 /* EQUIPOS SIN HOVER */
+
 @media (hover: none), (pointer: coarse) {
     .video-toggle {
         display: inline-flex;
@@ -403,8 +431,199 @@ body {
 }
 
 /* NAVEGACIÓN CON TECLADO */
+
 .media-card-video:focus-within .video-toggle {
     display: inline-flex;
+}
+
+
+/*==================================*/
+/* CATEGORÍAS DE PRODUCTOS */
+/*==================================*/
+
+.category-bar {
+    width: 100%;
+    padding: 20px var(--page-gutter);
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    background: var(--blanco);
+}
+
+
+/* BOTONES */
+
+.category-pill {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    padding: 12px 22px;
+
+    background: var(--negro);
+    color: var(--blanco);
+
+    border: 1px solid var(--morado);
+    border-radius: 30px;
+
+    font-family: "Schibsted Grotesk", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+
+    cursor: pointer;
+
+    transition:
+        background 250ms ease,
+        color 250ms ease,
+        border-color 250ms ease,
+        transform 250ms ease;
+}
+
+
+/* ICONOS */
+
+.category-pill i {
+    color: var(--amarillo);
+    font-size: 15px;
+}
+
+
+/* EFECTO AL PASAR EL CURSOR */
+
+.category-pill:hover {
+    background: var(--morado);
+    color: var(--blanco);
+    border-color: var(--morado);
+    transform: translateY(-3px);
+}
+
+.category-pill:hover i {
+    color: var(--blanco);
+}
+
+
+/* CATEGORÍA ACTIVA */
+
+.category-pill.is-active {
+    background: var(--azul);
+    color: var(--blanco);
+    border-color: var(--azul);
+}
+
+.category-pill.is-active i {
+    color: var(--amarillo);
+}
+
+.category-pill:focus-visible {
+    outline: 3px solid var(--amarillo);
+    outline-offset: 3px;
+}
+
+
+/*==================================*/
+/* BARRA DE PROMOCIONES */
+/*==================================*/
+
+.newsletter {
+    width: 100%;
+    padding: 2rem var(--page-gutter);
+
+    background: var(--azul);
+    color: var(--blanco);
+}
+
+.newsletter-inner {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
+
+
+/* TEXTO */
+
+.newsletter-text {
+    flex: 1;
+}
+
+.newsletter h2 {
+    color: var(--blanco);
+    font-size: 1.4rem;
+    margin-bottom: 5px;
+}
+
+.newsletter p {
+    color: var(--blanco);
+    font-size: 0.95rem;
+}
+
+
+/* FORMULARIO */
+
+.subscribe-form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.subscribe-form input {
+    width: 240px;
+    padding: 12px;
+
+    border: none;
+    border-radius: 6px;
+    outline: none;
+
+    font-family: inherit;
+    font-size: 14px;
+}
+
+
+/* BOTÓN */
+
+.btn-promo {
+    background: var(--negro);
+    color: var(--blanco);
+
+    border: none;
+    border-radius: 6px;
+
+    padding: 12px 24px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    white-space: nowrap;
+
+    transition: background 200ms ease;
+}
+
+.btn-promo:hover {
+    background: var(--morado);
+}
+
+.form-message {
+    margin-top: 0.6rem;
+    color: var(--blanco);
+}
+
+.form-message:empty {
+    display: none;
 }
 
 
@@ -416,26 +635,32 @@ body {
     width: 100%;
     background: var(--negro);
     color: var(--blanco);
+
     padding: 2rem 0 1rem;
     margin-top: 4rem;
+
     font-family: "Schibsted Grotesk", sans-serif;
 }
 
 
-/* CONTENEDOR DEL LOGO Y LAS COLUMNAS */
+/* CONTENEDOR PRINCIPAL */
+
 .footer-grid {
     display: flex;
     flex-direction: row;
     flex-wrap: nowrap;
     justify-content: space-between;
     align-items: flex-start;
+
     padding: 3rem 0 2rem;
     gap: 2rem;
+
     border-bottom: 1px solid rgba(255, 255, 255, 0.2);
 }
 
 
-/* LOGO DEL FOOTER A LA IZQUIERDA */
+/* LOGO DEL FOOTER */
+
 .footer-logo {
     flex-shrink: 0;
 }
@@ -448,19 +673,22 @@ body {
 }
 
 
-/* COLUMNAS DEL FOOTER A LA DERECHA */
+/* COLUMNAS DEL FOOTER */
+
 .footer-links {
     display: flex;
     flex-direction: row;
     flex-wrap: nowrap;
     justify-content: flex-end;
     align-items: flex-start;
+
     gap: 3rem;
     margin-left: auto;
 }
 
 
 /* CADA COLUMNA */
+
 .footer-col {
     min-width: 120px;
     max-width: 220px;
@@ -470,7 +698,9 @@ body {
     font-size: 0.85rem;
     letter-spacing: 1px;
     font-weight: 700;
+
     color: var(--amarillo);
+
     margin-bottom: 0.7rem;
     text-transform: uppercase;
 }
@@ -520,14 +750,20 @@ body {
 
 .social-icons a {
     color: var(--blanco);
+
     border: 1.5px solid var(--blanco);
+
     width: 36px;
     height: 36px;
+
     border-radius: 8px;
+
     display: flex;
     align-items: center;
     justify-content: center;
+
     text-decoration: none;
+
     transition: all 0.25s ease;
 }
 
@@ -553,10 +789,13 @@ body {
 
 .footer-bottom {
     border-top: 1px solid rgba(255, 255, 255, 0.2);
+
     text-align: center;
     padding: 1rem 0;
+
     font-size: 0.85rem;
     color: var(--blanco);
+
     background: var(--negro);
 }
 
@@ -564,6 +803,9 @@ body {
 /*==================================*/
 /* DISEÑO RESPONSIVE */
 /*==================================*/
+
+
+/* TABLET */
 
 @media (max-width: 900px) {
 
@@ -579,12 +821,19 @@ body {
         gap: 1.5rem;
     }
 
+    .footer-col {
+        min-width: 100px;
+    }
+
 }
 
+
+/* CELULARES Y TABLETS PEQUEÑAS */
 
 @media (max-width: 768px) {
 
     /* MENÚ */
+
     .main-nav {
         display: none;
     }
@@ -593,7 +842,9 @@ body {
         display: flex;
     }
 
+
     /* GALERÍA */
+
     .gallery {
         grid-template-columns: 1fr;
     }
@@ -602,7 +853,50 @@ body {
         height: 480px;
     }
 
+
+    /* CATEGORÍAS */
+
+    .category-bar {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 18px 10px;
+    }
+
+    .category-pill {
+        padding: 10px 14px;
+        font-size: 11px;
+    }
+
+
+    /* NEWSLETTER */
+
+    .newsletter-inner {
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+        gap: 1.2rem;
+    }
+
+    .newsletter-text {
+        width: 100%;
+        flex: auto;
+    }
+
+    .subscribe-form {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .subscribe-form input {
+        min-width: 0;
+        width: 65%;
+    }
+
+
     /* FOOTER */
+
     .footer-grid {
         flex-direction: column;
         flex-wrap: wrap;
@@ -629,6 +923,8 @@ body {
 }
 
 
+/* CELULARES PEQUEÑOS */
+
 @media (max-width: 480px) {
 
     .intro-title {
@@ -637,6 +933,27 @@ body {
 
     .media-card {
         height: 420px;
+    }
+
+    .category-bar {
+        gap: 8px;
+    }
+
+    .category-pill {
+        padding: 9px 12px;
+        font-size: 10px;
+    }
+
+    .subscribe-form input {
+        width: 100%;
+    }
+
+    .subscribe-form {
+        flex-direction: column;
+    }
+
+    .btn-promo {
+        width: 100%;
     }
 
     .footer-links {
