@@ -187,3 +187,80 @@ videoCards.forEach((card) => {
     }
   });
 });
+
+//Productos de MerchFresh//
+
+const productosMerchFresh = [
+    {
+      id: 1,
+      nombre: "Pantalon Baggy",
+      categoria: "Pantalones",
+      image: "img/Foto 7.png",
+      etiqueta: "Pantalones",
+      descripcion: "Pantalon de algodon, estilo baggy, ideal para un look casual.",
+      precio: 1098
+    },
+    {
+      id: 2,
+      nombre: "Pangtalones Baggy",
+      categoria: "Pantalones",
+      image: "img/Foto 8.png",
+      etiqueta: "Pantalones",
+      descripcion: "Pantalon de algodon, estilo baggy, gris claro ideal para un look casual.",
+      precio: 1298
+    },
+    {
+      id: 3,
+      nombre: "Pantalones Baggy",
+      categoria: "Pantalones",
+      image: "img/Foto 9.png",
+      etiqueta: "Pantalones",
+      descripcion: "Pantalon de algodon, estilo baggy,gris con blanco ideal para un look casual.",
+      precio: 1098
+    },
+    {
+      id: 4,
+      nombre: "Pantalones Baggy",
+      categoria: "Pantalones",
+      image: "img/Foto 10.png",
+      etiqueta: "Pantalones",
+      descripcion: "Pantalon de algodon, estilo baggy, negro ideal para un look casual.",
+      precio: 1098
+    },
+    {
+      id: 5,
+      nombre: "Pantalones Baggy",
+      categoria: "Pantalones",
+      image: "img/Foto 11.png",
+      etiqueta: "Pantalones",
+      descripcion: "Pantalon de algodon, estilo baggy, azul claro ideal para un look casual.",
+      precio: 1098
+    },
+    {
+      id: 6,
+      nombre: "Pantalones Baggy",
+      categoria: "Pantalones",
+      image: "img/Foto 12.png",
+      etiqueta: "Pantalones",
+      descripcion: "Pantalon de lino, estilo baggy, negro ideal para un look formal.",
+      precio: 1298
+    },
+    {
+      id: 7,
+      nombre: "Pantalones Baggy",
+      categoria: "Pantalones",
+      image: "img/Foto 13.png",
+      etiqueta: "Pantalones",
+      descripcion: "Pantalon de algodon, estilo baggy, azul claro ideal para un look casual.",
+      precio: 1098
+    },
+    {
+      id: 8,
+      nombre: "Pantalones Baggy",
+      categoria: "Pantalones",
+      image: "img/Foto 14.png",
+      etiqueta: "Pantalones",
+      descripcion: "Pantalon de algodon, estilo baggy, mezclilla normal ideal para un look casual.",
+      precio: 1298
+    }
+  ];

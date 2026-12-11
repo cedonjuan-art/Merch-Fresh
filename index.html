@@ -41,6 +41,15 @@
                 <a class="main-nav__link" href="#galeria">Galería</a>
             </nav>
 
+    <!--Icono del carrito de compras-->
+    <div class="header-carry">
+        <button class="cart-trigger" id="cart-trigger" type="button" aria-label="Abrir carro de compras">
+          <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+          <span class="cart-trigger__label">Carrito</span>
+          <span class="cart-trigger__count" id="cart-count">0</span>
+        </button>
+        
+
             <!-- BOTÓN MENÚ MÓVIL -->
             <button class="menu-toggle"
                     type="button"
@@ -52,6 +61,7 @@
                 <span class="menu-toggle__line"></span>
 
             </button>
+        </div>    
 
         </div>
 
@@ -138,7 +148,7 @@
                     loop
                     playsinline
                     preload="metadata"
-                    poster="img/Foto 2.png"
+                    poster="img/hero.mp4"
                     aria-label="Video de presentación de Merch Fresh">
 
                     <source src="img/hero.mp4" type="video/mp4">
@@ -266,6 +276,9 @@
         </div>
 
 
+        <!-- Sección carrito de compras -->
+         <div class="merchfresh" id="merchfresh-cart"></div>
+
         <!--================================-->
         <!-- BARRA DE PROMOCIONES -->
         <!--================================-->
@@ -308,6 +321,37 @@
 
     </main>
 
+    <!----========IMPORTANTE:CARRO DE COMPRAS===========-->
+
+<div class="cart-MerchFresh" id="cart-MerchFresh" hidden></div>
+
+
+  <!-- Panel lateral (drawer) del carrito de compras -->
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Carrito de compras" aria-hidden="true">
+    <div class="cart-MerchFresh-header">
+      <h3>Tu Pedido</h3>
+      <button class="cart-close" id="cart-close" type="button" aria-label="Cerrar carrito">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+
+
+    <div class="cart-MerchFresh-body" id="cart-items">
+      <p class="cart-empty">Tu carrito está vacío. Agrega productos desde el menú.</p>
+    </div>
+
+
+    <div class="cart-MerchFresh-footer">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <strong id="cart-total">$0 MXN</strong>
+      </div>
+      <div class="cart-footer-actions">
+        <button class="btn-secondary" id="cart-clear" type="button">Vaciar</button>
+        <button class="btn-primary" id="cart-checkout" type="button">Finalizar pedido</button>
+      </div>
+    </div>
+  </aside>
 
     <!--================================-->
     <!-- FOOTER -->
