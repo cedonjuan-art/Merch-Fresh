@@ -1,3 +1,4 @@
+
 <!-- Carlos Eduardo Don Juan Dominguez -->
 <!-- Programación y arquitectura web -->
 <!-- Entregable 4 y 5 -->
@@ -19,7 +20,7 @@
 
     <!-- FONT AWESOME -->
     <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 
     <!-- CSS -->
     <link rel="stylesheet" href="css/style.css">
@@ -41,52 +42,56 @@
                 <a class="main-nav__link" href="#galeria">Galería</a>
             </nav>
 
-    <!--Icono del carrito de compras-->
-    <div class="header-carry">
-        <button class="cart-trigger" id="cart-trigger" type="button" aria-label="Abrir carro de compras">
-          <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
-          <span class="cart-trigger__label">Carrito</span>
-          <span class="cart-trigger__count" id="cart-count">0</span>
-        </button>
-        
+            <!-- ICONO DEL CARRITO -->
+            <div class="header-carry">
 
-            <!-- BOTÓN MENÚ MÓVIL -->
-            <button class="menu-toggle"
+                <button class="cart-trigger"
+                    id="cart-trigger"
+                    type="button"
+                    aria-label="Abrir carrito de compras">
+
+                    <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+                    <span class="cart-trigger__label">Carrito</span>
+                    <span class="cart-trigger__count" id="cart-count">0</span>
+
+                </button>
+
+                <!-- BOTÓN MENÚ MÓVIL -->
+                <button class="menu-toggle"
                     type="button"
                     aria-label="Abrir menú"
                     aria-expanded="false"
                     aria-controls="menu-principal">
 
-                <span class="menu-toggle__line"></span>
-                <span class="menu-toggle__line"></span>
+                    <span class="menu-toggle__line"></span>
+                    <span class="menu-toggle__line"></span>
 
-            </button>
-        </div>    
+                </button>
+
+            </div>
 
         </div>
 
     </header>
 
-
     <!-- MENÚ MÓVIL -->
     <nav class="mobile-nav"
-         id="menu-principal"
-         aria-label="Menú móvil"
-         hidden>
+        id="menu-principal"
+        aria-label="Menú móvil"
+        hidden>
 
         <a href="#inicio">Inicio</a>
         <a href="#galeria">Galería</a>
 
     </nav>
 
-
     <!-- CONTENIDO PRINCIPAL -->
     <main>
 
         <!-- PRESENTACIÓN -->
         <section class="intro"
-                 aria-labelledby="intro-title"
-                 id="inicio">
+            aria-labelledby="intro-title"
+            id="inicio">
 
             <h1 class="intro-title" id="intro-title">
                 MÁS QUE MODA
@@ -101,11 +106,10 @@
 
         </section>
 
-
         <!-- GALERÍA PRINCIPAL -->
         <section class="gallery"
-                 id="galeria"
-                 aria-label="Galería principal">
+            id="galeria"
+            aria-label="Galería principal">
 
             <!-- IMAGEN 1 -->
             <article class="media-card">
@@ -137,7 +141,6 @@
 
             </article>
 
-
             <!-- VIDEO -->
             <article class="media-card media-card-video" data-video-card>
 
@@ -148,7 +151,6 @@
                     loop
                     playsinline
                     preload="metadata"
-                    poster="img/hero.mp4"
                     aria-label="Video de presentación de Merch Fresh">
 
                     <source src="img/hero.mp4" type="video/mp4">
@@ -173,24 +175,22 @@
 
                 <!-- BOTÓN DE VIDEO -->
                 <button class="video-toggle"
-                        type="button"
-                        data-video-toggle
-                        aria-label="Reproducir video"
-                        aria-pressed="false">
+                    type="button"
+                    data-video-toggle
+                    aria-label="Reproducir video"
+                    aria-pressed="false">
 
                     <span class="video-toggle__icon"
-                          data-toggle-icon
-                          aria-hidden="true">▶️</span>
+                        data-toggle-icon
+                        aria-hidden="true">▶️</span>
 
-                    <span class="video-toggle__text"
-                          data-toggle-text>
+                    <span class="video-toggle__text" data-toggle-text>
                         Reproducir video
                     </span>
 
                 </button>
 
             </article>
-
 
             <!-- IMAGEN 2 -->
             <article class="media-card">
@@ -225,59 +225,62 @@
         </section>
 
 
-        <!--================================-->
-        <!-- CATEGORÍAS DE PRODUCTOS -->
-        <!--================================-->
+<!--================================-->
+<!-- CATEGORÍAS DE PRODUCTOS -->
+<!--================================-->
 
-        <div class="category-bar"
-             role="group"
-             aria-label="Categorías de productos">
+<div class="category-bar" role="tablist" aria-label="Categorías de productos">
 
-            <button class="category-pill is-active"
-                    type="button"
-                    data-category="todos"
-                    aria-pressed="true">
+    <button class="category-pill is-active"
+            type="button"
+            data-category="todos"
+            role="tab"
+            aria-selected="true">
 
-                <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
-                Todos
+        <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+        Todos
 
-            </button>
+    </button>
 
-            <button class="category-pill"
-                    type="button"
-                    data-category="Pantalones regulares"
-                    aria-pressed="false">
+    <button class="category-pill"
+            type="button"
+            data-category="Pantalones regulares"
+            role="tab"
+            aria-selected="false">
 
-                <i class="fa-solid fa-person" aria-hidden="true"></i>
-                Pantalones regulares
+        <i class="fa-solid fa-person" aria-hidden="true"></i>
+        Pantalones regulares
 
-            </button>
+    </button>
 
-            <button class="category-pill"
-                    type="button"
-                    data-category="Pantalones baggy"
-                    aria-pressed="false">
+    <button class="category-pill"
+            type="button"
+            data-category="Pantalones"
+            role="tab"
+            aria-selected="false">
 
-                <i class="fa-solid fa-shirt" aria-hidden="true"></i>
-                Pantalones baggy
+        <i class="fa-solid fa-shirt" aria-hidden="true"></i>
+        Pantalones baggy
 
-            </button>
+    </button>
 
-            <button class="category-pill"
-                    type="button"
-                    data-category="Calcetas"
-                    aria-pressed="false">
+    <button class="category-pill"
+            type="button"
+            data-category="Calcetas"
+            role="tab"
+            aria-selected="false">
 
-                <i class="fa-solid fa-socks" aria-hidden="true"></i>
-                Calcetas &amp; Extras
+        <i class="fa-solid fa-socks" aria-hidden="true"></i>
+        Calcetas &amp; Extras
 
-            </button>
+    </button>
 
-        </div>
+</div>
 
 
-        <!-- Sección carrito de compras -->
-         <div class="merchfresh" id="merchfresh-cart"></div>
+        <!-- CATÁLOGO DE PRODUCTOS -->
+        <!-- IMPORTANTE: este ID coincide con el JavaScript -->
+        <div class="merchfresh" id="merchfresh-grid"></div>
 
         <!--================================-->
         <!-- BARRA DE PROMOCIONES -->
@@ -298,8 +301,8 @@
                 </div>
 
                 <form id="subscribeForm"
-                      class="subscribe-form"
-                      novalidate>
+                    class="subscribe-form"
+                    novalidate>
 
                     <input
                         id="email"
@@ -321,37 +324,74 @@
 
     </main>
 
-    <!----========IMPORTANTE:CARRO DE COMPRAS===========-->
+    <!--================================-->
+    <!-- CARRITO DE COMPRAS -->
+    <!--================================-->
 
-<div class="cart-MerchFresh" id="cart-MerchFresh" hidden></div>
-
-
-  <!-- Panel lateral (drawer) del carrito de compras -->
-  <aside class="cart-drawer" id="cart-drawer" aria-label="Carrito de compras" aria-hidden="true">
-    <div class="cart-MerchFresh-header">
-      <h3>Tu Pedido</h3>
-      <button class="cart-close" id="cart-close" type="button" aria-label="Cerrar carrito">
-        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
-      </button>
+    <!-- FONDO DEL CARRITO -->
+    <!-- IMPORTANTE: este ID coincide con el JavaScript -->
+    <div class="cart-MerchFresh"
+        id="cart-merchfresh"
+        hidden>
     </div>
 
+    <!-- PANEL LATERAL DEL CARRITO -->
+    <aside class="cart-drawer"
+        id="cart-drawer"
+        aria-label="Carrito de compras"
+        aria-hidden="true">
 
-    <div class="cart-MerchFresh-body" id="cart-items">
-      <p class="cart-empty">Tu carrito está vacío. Agrega productos desde el menú.</p>
-    </div>
+        <div class="cart-MerchFresh-header">
 
+            <h3>Tu Pedido</h3>
 
-    <div class="cart-MerchFresh-footer">
-      <div class="cart-total-row">
-        <span>Total</span>
-        <strong id="cart-total">$0 MXN</strong>
-      </div>
-      <div class="cart-footer-actions">
-        <button class="btn-secondary" id="cart-clear" type="button">Vaciar</button>
-        <button class="btn-primary" id="cart-checkout" type="button">Finalizar pedido</button>
-      </div>
-    </div>
-  </aside>
+            <button class="cart-close"
+                id="cart-close"
+                type="button"
+                aria-label="Cerrar carrito">
+
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+
+            </button>
+
+        </div>
+
+        <div class="cart-MerchFresh-body" id="cart-items">
+
+            <p class="cart-empty">
+                Tu carrito está vacío. Agrega productos desde el menú.
+            </p>
+
+        </div>
+
+        <div class="cart-MerchFresh-footer">
+
+            <div class="cart-total-row">
+
+                <span>Total</span>
+                <strong id="cart-total">$0 MXN</strong>
+
+            </div>
+
+            <div class="cart-footer-actions">
+
+                <button class="btn-secondary"
+                    id="cart-clear"
+                    type="button">
+                    Vaciar
+                </button>
+
+                <button class="btn-primary"
+                    id="cart-checkout"
+                    type="button">
+                    Finalizar pedido
+                </button>
+
+            </div>
+
+        </div>
+
+    </aside>
 
     <!--================================-->
     <!-- FOOTER -->
@@ -371,7 +411,6 @@
 
             </div>
 
-
             <!-- COLUMNAS -->
             <div class="footer-links">
 
@@ -387,7 +426,6 @@
 
                 </div>
 
-
                 <!-- QUIÉNES SOMOS -->
                 <div class="footer-col">
 
@@ -401,7 +439,6 @@
 
                 </div>
 
-
                 <!-- REDES SOCIALES -->
                 <div class="footer-col">
 
@@ -411,24 +448,24 @@
 
                         <li>
                             <a href="https://www.facebook.com/share/1CdJdhSgzk/?mibextid=wwXIfr"
-                               target="_blank"
-                               rel="noopener noreferrer">
+                                target="_blank"
+                                rel="noopener noreferrer">
                                 Facebook
                             </a>
                         </li>
 
                         <li>
                             <a href="https://www.instagram.com/x.carlos.mx?evlk=bmVmZTh2N3F1dXRv&utm_source=qr"
-                               target="_blank"
-                               rel="noopener noreferrer">
+                                target="_blank"
+                                rel="noopener noreferrer">
                                 Instagram
                             </a>
                         </li>
 
                         <li>
                             <a href="https://www.tiktok.com/@x.carlos.mx?_r=1&_t=ZS-9BjEqaGbPst"
-                               target="_blank"
-                               rel="noopener noreferrer">
+                                target="_blank"
+                                rel="noopener noreferrer">
                                 TikTok
                             </a>
                         </li>
@@ -441,34 +478,33 @@
 
         </div>
 
-
         <!-- ICONOS DE REDES SOCIALES -->
         <div class="footer-social">
 
             <div class="container social-icons">
 
                 <a href="https://www.facebook.com/share/1CdJdhSgzk/?mibextid=wwXIfr"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   aria-label="Facebook">
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Facebook">
 
                     <i class="fa-brands fa-facebook-f"></i>
 
                 </a>
 
                 <a href="https://www.instagram.com/x.carlos.mx?evlk=bmVmZTh2N3F1dXRv&utm_source=qr"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   aria-label="Instagram">
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram">
 
                     <i class="fa-brands fa-instagram"></i>
 
                 </a>
 
                 <a href="https://www.tiktok.com/@x.carlos.mx?_r=1&_t=ZS-9BjEqaGbPst"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   aria-label="TikTok">
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="TikTok">
 
                     <i class="fa-brands fa-tiktok"></i>
 
@@ -477,7 +513,6 @@
             </div>
 
         </div>
-
 
         <!-- DERECHOS DE AUTOR -->
         <div class="footer-bottom">
@@ -493,8 +528,56 @@
 
     </footer>
 
+    <!-- FUNCIONES DEL MENÚ MÓVIL Y AÑO -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
 
-    <!-- JAVASCRIPT -->
+            const menuButton = document.querySelector(".menu-toggle");
+            const mobileMenu = document.getElementById("menu-principal");
+
+            if (menuButton && mobileMenu) {
+
+                menuButton.addEventListener("click", () => {
+
+                    const menuAbierto = !mobileMenu.hidden;
+
+                    mobileMenu.hidden = menuAbierto;
+
+                    menuButton.setAttribute(
+                        "aria-expanded",
+                        String(!menuAbierto)
+                    );
+
+                    menuButton.setAttribute(
+                        "aria-label",
+                        menuAbierto ? "Abrir menú" : "Cerrar menú"
+                    );
+
+                });
+
+                mobileMenu.querySelectorAll("a").forEach((link) => {
+
+                    link.addEventListener("click", () => {
+
+                        mobileMenu.hidden = true;
+                        menuButton.setAttribute("aria-expanded", "false");
+
+                    });
+
+                });
+
+            }
+
+            const anio = document.getElementById("anio");
+
+            if (anio) {
+                anio.textContent = new Date().getFullYear();
+            }
+
+        });
+    </script>
+
+    <!-- JAVASCRIPT PRINCIPAL -->
     <script src="js/script.js"></script>
 
 </body>
